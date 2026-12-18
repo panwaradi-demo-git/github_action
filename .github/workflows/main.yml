@@ -1,0 +1,14 @@
+
+name: My First Workflow
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  demo:
+    runs-on: macos-latest
+
+    steps:
+      - name: first
+         run: echo "my first workflow"
